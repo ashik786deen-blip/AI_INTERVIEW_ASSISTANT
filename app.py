@@ -9,7 +9,7 @@ st.set_page_config(
 )
 
 
-st.title("🤖 AI INTERVIEW ASSISTANT")
+st.title("AI INTERVIEW ASSISTANT")
 st.caption("Developed by Ahamed Ashik Deen")
 
 job_role = st.selectbox(
@@ -39,12 +39,11 @@ with st.sidebar:
     with st.expander("👤 My Profile", expanded=False):
 
         st.write("Name: Ahamed Ashik Deen")
-        st.write("Age: 19")
+        st.write("Age: 21")
         st.write("College: Sethu Institute of Technology")
-        st.write("Department: Artificial Intelligence and Data Science")
+        st.write("Department: AI&DS")
         st.write("Year: 3rd Year")
 
-        st.write("### About Me")
 
         st.write("""
         Hello! I am Ahamed Ashik Deen.
@@ -56,7 +55,7 @@ with st.sidebar:
         """)
 
     
-    with st.expander("📌 About Project", expanded=False):
+    with st.expander(" About Project", expanded=False):
 
         st.write("### AI Interview Preparation Assistant")
 
@@ -72,7 +71,7 @@ with st.sidebar:
         """)
 
 
-st.sidebar.subheader("🤖 Choose AI Model")
+st.sidebar.subheader(" Choose AI Model")
 
 selected_model = st.sidebar.radio(
     "Select Model",
@@ -141,7 +140,7 @@ if st.button("Generate Interview Questions 🚀"):
 
             st.success("Questions Generated Successfully!")
 
-            st.subheader("📝 Your Interview Questions")
+            st.subheader(" Your Interview Questions")
 
             st.write(result)
 
