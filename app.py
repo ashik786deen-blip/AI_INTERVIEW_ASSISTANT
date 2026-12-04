@@ -36,7 +36,7 @@ experience = st.selectbox(
 
 with st.sidebar:
 
-    with st.expander("👤 My Profile", expanded=False):
+    with st.expander(" My Profile", expanded=False):
 
         st.write("Name: Ahamed Ashik Deen")
         st.write("Age: 21")
